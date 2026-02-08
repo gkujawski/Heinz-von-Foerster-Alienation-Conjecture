@@ -33,18 +33,25 @@ The script utilizes a `ProbabilisticCellularAutomaton` to model the system:
 
 ## How to Run
 
-This script is designed to be executed using [Processing.py](https://py.processing.org/), a Python mode for the Processing development environment, which handles the graphical visualization.
+This script is designed to be executed using py5, a Python library for creative coding that is compatible with Processing's graphical functions.
 
-1.  **Install Processing:** If you don't have it, download and install the [Processing IDE](https://processing.org/download/).
-2.  **Install Python Mode:**
-    *   Open the Processing IDE.
-    *   Go to `Tools` -> `Add Tool...`.
-    *   Search for "Python Mode for Processing" and install it.
-3.  **Open and Run the Script:**
-    *   Open the `Von Foerster's Conjecture.py` file in the Processing IDE (File -> Open...).
-    *   Click the "Run" button (triangle icon) in the Processing IDE.
+1. **Install Python and py5:**
+   - If you don't have it, download and install Python (version 3.8 or newer).
+   - Install py5 by running the following command in your terminal or command prompt:
+     ```bash
+     pip install py5
+     ```
 
-The simulation will open a graphical window displaying the cellular automaton and real-time metrics. After the simulation completes, final average results will be printed to the console.
+2. **Install Thonny IDE (Recommended):**
+   - Download and install Thonny, a beginner-friendly Python IDE that works well with py5.
+   - Open Thonny and go to **Tools -> Manage packages...**.
+   - Search for "py5" and install it through Thonny's package manager to ensure proper integration.
+
+3. **Open and Run the Script:**
+   - In Thonny, open the `Von Foerster's Conjecture.py` file (**File -> Open...**).
+   - Run the script by clicking the green "Run" button or pressing **F5**.
+
+The simulation will open a graphical window displaying the cellular automaton and real-time metrics. After the simulation completes, final average results will be printed to the console in Thonny's shell.
 
 ## Dependencies
 
